@@ -295,7 +295,7 @@
                         <span>3. Cotidiano (60%)</span>
                     </button>
                     <button onclick="switchTab('tasks_exam')" data-tab="tasks_exam" class="nav-tab-desktop flex items-center gap-2 px-3.5 py-3 text-sm font-semibold border-b-2 transition shrink-0">
-                        <span>4. Tareas(10%) y Prueba (25%)</span>
+                        <span>4. Tareas(10%) y Proyecto (25%)</span>
                     </button>
                     <button onclick="switchTab('logbook')" data-tab="logbook" class="nav-tab-desktop flex items-center gap-2 px-3.5 py-3 text-sm font-semibold border-b-2 transition shrink-0">
                         <span>5. Bitácora</span>
@@ -340,9 +340,9 @@
                             <p class="text-[11px] text-amber-700 mt-0.5">Suma de 3 tareas</p>
                         </div>
                         <div class="bg-rose-50 border border-rose-100 rounded-xl p-3">
-                            <p class="text-xs text-rose-700 font-semibold">Prueba del Periodo</p>
+                            <p class="text-xs text-rose-700 font-semibold">Proyecto del Periodo</p>
                             <p class="text-xl font-extrabold text-rose-950 mt-0.5">25%</p>
-                            <p class="text-[11px] text-rose-600 mt-0.5">1 prueba por periodo</p>
+                            <p class="text-[11px] text-rose-600 mt-0.5">1 proyecto por periodo</p>
                         </div>
                     </div>
                 </div>
@@ -352,13 +352,13 @@
                     <div class="lg:col-span-5 space-y-5">
                         <div class="bg-white rounded-2xl shadow-xs border border-slate-200 p-4 sm:p-5">
                             <h3 class="text-base font-bold text-slate-800 mb-1">Puntajes Máximos del Nivel</h3>
-                            <p class="text-xs text-slate-500 mb-4">Define los puntos totales de la prueba y de cada tarea para <strong id="configGradePeriodText">1.º Nivel — I Periodo</strong>. Aplica a todas las secciones de este nivel en la institución actual.</p>
+                            <p class="text-xs text-slate-500 mb-4">Define los puntos totales del proyecto y de cada tarea para <strong id="configGradePeriodText">1.º Nivel — I Periodo</strong>. Aplica a todas las secciones de este nivel en la institución actual.</p>
 
                             <div class="space-y-3.5">
-                                <!-- Puntaje máximo de la Prueba -->
+                                <!-- Puntaje máximo de la Proyecto -->
                                 <div class="bg-rose-50/70 border border-rose-200 rounded-xl p-3.5">
                                     <label for="examMaxPointsInput" class="block text-xs font-bold text-rose-900 uppercase tracking-wide mb-1">
-                                        Puntos Totales de la Prueba (Vale 25%)
+                                        Puntos Totales de la Proyecto (Vale 25%)
                                     </label>
                                     <div class="flex items-center gap-3">
                                         <input type="number" id="examMaxPointsInput" min="1" max="500" step="1" onchange="updateLevelConfig()" class="w-28 bg-white border border-rose-300 rounded-xl px-3 py-2 text-base font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-rose-500">
@@ -516,7 +516,7 @@
             </section>
 
             <!-- ===================================================================== -->
-            <!-- PESTAÑA 4: TAREAS (10%) Y PRUEBA DEL PERIODO (25%)                    -->
+            <!-- PESTAÑA 4: TAREAS (10%) Y PROYECTO DEL PERIODO (25%)                    -->
             <!-- ===================================================================== -->
             <section id="tab-tasks_exam" class="tab-panel hidden space-y-5">
                 <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
@@ -540,15 +540,15 @@
                         </div>
                     </div>
 
-                    <!-- BLOQUE PRUEBA ÚNICA DEL PERIODO (25%) -->
+                    <!-- BLOQUE PROYECTO ÚNICA DEL PERIODO (25%) -->
                     <div class="xl:col-span-5 bg-white rounded-2xl shadow-xs border border-slate-200 p-4 sm:p-5">
                         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-100">
                             <div>
                                 <h2 class="text-base sm:text-lg font-bold text-slate-800 flex items-center gap-2">
                                     <span class="w-2.5 h-5 bg-rose-500 rounded-full"></span>
-                                    Prueba del Periodo (25%)
+                                    Proyecto del Periodo (25%)
                                 </h2>
-                                <p class="text-xs text-slate-500">1 prueba única configurada para este nivel.</p>
+                                <p class="text-xs text-slate-500">1 proyecto único configurada para este nivel.</p>
                             </div>
                             <div class="text-xs bg-rose-50 text-rose-900 border border-rose-200 px-3 py-1.5 rounded-xl font-bold">
                                 Valor: <span id="lblExamMax">30</span> pts = 25%
@@ -556,7 +556,7 @@
                         </div>
 
                         <div id="examListContainer" class="divide-y divide-slate-100 border border-slate-200 rounded-xl overflow-hidden">
-                            <!-- Lista de calificación de prueba -->
+                            <!-- Lista de calificación de proyecto -->
                         </div>
                     </div>
                 </div>
@@ -718,7 +718,7 @@
                                     <th class="py-3.5 px-3 font-semibold text-center bg-blue-900/50">Asist.<br><span class="text-blue-200 font-normal">(5%)</span></th>
                                     <th class="py-3.5 px-3 font-semibold text-center bg-indigo-900/50">Cotidiano<br><span class="text-indigo-200 font-normal">(60%)</span></th>
                                     <th class="py-3.5 px-3 font-semibold text-center bg-amber-900/40">Tareas<br><span class="text-amber-200 font-normal">(10%)</span></th>
-                                    <th class="py-3.5 px-3 font-semibold text-center bg-rose-900/40">Prueba<br><span class="text-rose-200 font-normal">(25%)</span></th>
+                                    <th class="py-3.5 px-3 font-semibold text-center bg-rose-900/40">Proyecto<br><span class="text-rose-200 font-normal">(25%)</span></th>
                                     <th class="py-3.5 px-3 font-semibold text-center bg-slate-900">Nota Final<br><span class="text-slate-300 font-normal">(100%)</span></th>
                                     <th class="py-3.5 px-3 font-semibold text-center">Condición</th>
                                     <th class="py-3.5 px-3 font-semibold text-center">Reporte</th>
@@ -1448,7 +1448,7 @@
                 ? Math.min(10, (totalTasksObtained / totalTasksMax) * 10)
                 : 0;
 
-            // 4. PRUEBA ÚNICA DEL PERIODO (25%)
+            // 4. PROYECTO ÚNIC0 DEL PERIODO (25%)
             const examObtained = parseFloat(record.exams?.[studentId]) || 0;
             const examMax = parseFloat(cfg.examMax) || 1;
             const examPct = examMax > 0
@@ -2273,7 +2273,7 @@ ${st.inactive ? '<span class="px-1.5 py-0.5 text-[10px] font-semibold rounded bg
         }
 
         // =====================================================================
-        // RENDER PESTAÑA 4: TAREAS (10%) Y PRUEBA DEL PERIODO (25%)
+        // RENDER PESTAÑA 4: TAREAS (10%) Y PROYECTO DEL PERIODO (25%)
         // =====================================================================
 
         function renderTasksAndExamTab() {
@@ -2393,7 +2393,7 @@ ${st.inactive ? '<span class="px-1.5 py-0.5 text-[10px] font-semibold rounded bg
                 if (isNaN(num) || num < 0) num = 0;
                 if (num > maxAllowed) {
                     num = maxAllowed;
-                    showToast(`El puntaje máximo de la prueba en este nivel es ${maxAllowed} pts`, 'info');
+                    showToast(`El puntaje máximo de la proyecto en este nivel es ${maxAllowed} pts`, 'info');
                 }
                 record.exams[studentId] = num;
             }
@@ -3184,7 +3184,7 @@ function guardarEdicionIndicadorCotidiano(obsId, period) {
     const asistencia = Number(calc.attendance ?? calc.asistencia ?? 0);
     const cotidiano = Number(calc.dailywork ?? calc.cotidiano ?? 0);
     const tareas = Number(calc.tasks ?? calc.tareas ?? 0);
-    const proyecto = Number(calc.project ?? calc.proyecto ?? calc.exam ?? calc.prueba ?? 0);
+    const proyecto = Number(calc.project ?? calc.proyecto ?? calc.exam ?? calc.proyecto ?? 0);
 
     const totalCalculado = calc.total ?? calc.final ?? calc.notaFinal;
     const notaFinal = totalCalculado !== undefined && totalCalculado !== null && !Number.isNaN(Number(totalCalculado))
@@ -3524,9 +3524,9 @@ const activeStudents = sec ? sec.students.filter(st => !st.inactive) : [];
                                 <td class="py-3 px-3 text-right font-extrabold text-amber-900">${g.tasksPct.toFixed(2)}%</td>
                             </tr>
 
-                            <!-- 4. Prueba del Periodo -->
+                            <!-- 4. Proyecto del Periodo -->
                             <tr>
-                                <td class="py-3 px-3 font-bold text-slate-800">4. Prueba del Periodo</td>
+                                <td class="py-3 px-3 font-bold text-slate-800">4. Proyecto del Periodo</td>
                                 <td class="py-3 px-3 text-center font-semibold">25%</td>
                                 <td class="py-3 px-3 text-xs text-slate-600">
                                     Puntaje obtenido: <strong>${g.examBreakdown.examObtained}</strong> de <strong>${g.examBreakdown.examMax}</strong> puntos
@@ -3641,7 +3641,7 @@ const activeStudents = sec ? sec.students.filter(st => !st.inactive) : [];
     return String(limpio).replace('.', ',');
   };
 
-  const encabezados = ['Id', 'Nombre', 'Trabajo cotidiano', 'Tareas', 'Prueba', 'Asistencia'];
+  const encabezados = ['Id', 'Nombre', 'Trabajo cotidiano', 'Tareas', 'Proyecto', 'Asistencia'];
   const lineas = [encabezados.join(';')];
 
   estudiantesOrdenados.forEach((st) => {
@@ -3651,7 +3651,7 @@ const activeStudents = sec ? sec.students.filter(st => !st.inactive) : [];
 
     const cotidiano = Number(notas.dailyWorkPct ?? 0);
     const tareas = Number(notas.tasksPct ?? 0);
-    const prueba = Number(notas.examPct ?? 0);
+    const proyecto = Number(notas.examPct ?? 0);
     const asistencia = Number(notas.attendancePct ?? 0);
 
     const idEstudiante = st.cedula || st.idNumber || st.identificacion || st.id || '';
@@ -3662,7 +3662,7 @@ const activeStudents = sec ? sec.students.filter(st => !st.inactive) : [];
       escaparCSV(nombreEstudiante),
       formatearNum(cotidiano),
       formatearNum(tareas),
-      formatearNum(prueba),
+      formatearNum(proyecto),
       formatearNum(asistencia)
     ].join(';'));
   });
