@@ -2027,6 +2027,7 @@ ${st.inactive ? '<span class="px-1.5 py-0.5 text-[10px] font-semibold rounded bg
                     </div>
                 `;
           }).join('');
+            }
 
 function renderAttBtn(studentId, code, label, isSelected, color, isDisabled = false) {
     const styles = {
@@ -3820,7 +3821,7 @@ const activeStudents = sec ? sec.students.filter(st => !st.inactive) : [];
             } else {
                 renderWelcomeScreen();
             }
-        });
+        }); 
     </script>
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
